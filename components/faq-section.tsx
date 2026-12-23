@@ -76,7 +76,7 @@ export function FAQSection() {
           <span><em>frequentes</em></span>
         </h2>
         <p className={styles.description}>
-          Se tiver outra dúvida, fale com a Fernanda pelo link de contato.
+          Se tiver outra dúvida, fale com a Fernanda pelo WhatsApp.
         </p>
         <a
           className={styles.cta}

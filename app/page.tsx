@@ -14,7 +14,7 @@ const consultationLinks = [
   {
     label: "Agendamento",
     title: "Marcar consulta",
-    text: "Fale com a Fernanda pelo link de contato para consultar a disponibilidade e combinar um horário de consulta.",
+    text: "Fale com a Fernanda pelo WhatsApp para consultar a disponibilidade e combinar um horário de consulta.",
     cta: "Consultar horários",
     href: whatsappLink(),
     Icon: WhatsappIcon,
@@ -23,7 +23,7 @@ const consultationLinks = [
     label: "Informações",
     title: "Grupos e mentoria",
     text: "Saiba mais sobre os grupos de emagrecimento e, se você é nutricionista, sobre a mentoria para criar o seu grupo.",
-    cta: "Perguntar pelo link de contato",
+    cta: "Perguntar pelo WhatsApp",
     href: whatsappLink("Olá, Fernanda! Gostaria de saber mais sobre os grupos de emagrecimento e a mentoria."),
     Icon: ArrowUpRight,
   },
@@ -109,7 +109,7 @@ export default function Home() {
         </div>
       </footer>
 
-      <a className="floating-whatsapp" href={whatsappLink()} target="_blank" rel="noopener noreferrer" aria-label="Falar com Fernanda pelo link de contato">
+      <a className="floating-whatsapp" href={whatsappLink()} target="_blank" rel="noopener noreferrer" aria-label="Falar com Fernanda pelo WhatsApp">
         <WhatsappIcon /><span>Vamos conversar</span>
       </a>
       <MotionDirector />

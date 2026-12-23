@@ -3,7 +3,7 @@ import { whatsappLink } from "@/lib/site";
 import styles from "./process.module.css";
 
 const steps = [
-  { number: "01", title: "Envie uma mensagem", description: "Abra o link de contato e conte à Fernanda que você quer marcar uma consulta." },
+  { number: "01", title: "Envie uma mensagem", description: "Chame no WhatsApp e conte à Fernanda que você quer marcar uma consulta." },
   { number: "02", title: "Tire suas dúvidas", description: "Pergunte sobre valores, horários e formatos de atendimento disponíveis." },
   { number: "03", title: "Combine o horário", description: "Escolha um horário disponível e confirme o agendamento com a Fernanda." },
 ];
@@ -14,7 +14,7 @@ export function Process() {
       <div className="section-kicker" data-reveal><span>02 / COMO FUNCIONA</span></div>
       <div className={styles.introduction}>
         <h2 id="process-heading" data-reveal>Como agendar<br /><em>sua consulta</em></h2>
-        <p data-reveal>Fale diretamente com a Fernanda pelo link de contato.</p>
+        <p data-reveal>Fale diretamente com a Fernanda pelo WhatsApp.</p>
       </div>
       <ol className={styles.steps} aria-label="Primeiros passos para agendar sua consulta">
         {steps.map((step,index)=>(
@@ -25,7 +25,7 @@ export function Process() {
           </li>
         ))}
       </ol>
-      <a className="text-link" href={whatsappLink()} target="_blank" rel="noopener noreferrer" data-reveal>Agendar pelo link de contato <ArrowUpRight /></a>
+      <a className="text-link" href={whatsappLink()} target="_blank" rel="noopener noreferrer" data-reveal>Agendar pelo WhatsApp <ArrowUpRight /></a>
     </section>
   );
 }

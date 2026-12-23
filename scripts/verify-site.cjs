@@ -30,13 +30,12 @@ async function ensureInternalAndContactLinks(page) {
     }
     const target = new URL(href);
     if (target.hostname === "wa.me") {
-      // TODO: quando o WhatsApp for confirmado em lib/site.ts, fixe o número aqui.
+      assert.equal(target.pathname, "/5511976611024", href);
       assert.match(target.searchParams.get("text"), /Fernanda/);
       continue;
     }
     assert.ok(
-      href === "https://www.instagram.com/nutrifernandaalferes/" ||
-        href === "http://bio.site/FernandaAlferesNutri",
+      href === "https://www.instagram.com/nutrifernandaalferes/",
       href,
     );
   }

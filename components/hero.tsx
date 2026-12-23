@@ -30,7 +30,7 @@ export function Hero() {
         <a className={styles.cta} href={whatsappLink()} target="_blank" rel="noopener noreferrer" data-reveal="up" data-delay="620">
           <span>Agendar minha consulta</span><span className={styles.ctaIcon}><ArrowUpRight /></span>
         </a>
-        <p className={styles.availability} data-reveal="up" data-delay="700"><span /> Florianópolis/SC · Agendamento pelo link de contato</p>
+        <p className={styles.availability} data-reveal="up" data-delay="700"><span /> Florianópolis/SC · Agendamento pelo WhatsApp</p>
       </div>
       <div className={styles.bottom}>
         <a className={styles.discover} href="#filosofia"><span className={styles.scrollLine} /><span>CONHEÇA A ABORDAGEM</span></a>

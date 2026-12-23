@@ -8,7 +8,7 @@ const questions = [
   {
     question: "Como faço para agendar?",
     answer:
-      "Envie uma mensagem à Fernanda pelo link de contato para consultar os horários e combinar a data da consulta.",
+      "Envie uma mensagem à Fernanda pelo WhatsApp para consultar os horários e combinar a data da consulta.",
   },
   {
     question: "Quais são os focos da Fernanda?",
@@ -18,7 +18,7 @@ const questions = [
   {
     question: "Onde consulto valores e formatos de atendimento?",
     answer:
-      "Pergunte diretamente à Fernanda pelo link de contato sobre os valores e os formatos de atendimento disponíveis.",
+      "Pergunte diretamente à Fernanda pelo WhatsApp sobre os valores e os formatos de atendimento disponíveis.",
   },
   {
     question: "Onde encontro a Fernanda no Instagram?",
